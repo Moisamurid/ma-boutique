@@ -1,5 +1,4 @@
-package.json
-  {
+{
   "name": "ma-boutique",
   "private": true,
   "version": "1.0.0",
@@ -20,3 +19,4 @@ package.json
     "tailwindcss": "^3.4.16",
     "vite": "^6.0.3"
   }
+}
